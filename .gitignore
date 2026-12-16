@@ -5,3 +5,6 @@ cache/
 *.tgz
 *.env
 termux/.vercel
+.vercel
+*.bak
+__pycache__/
