@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/linked2-platform",
+  "stack": [
+    ".json(89)",
+    ".py(46)",
+    ".sh(39)",
+    ".ps1(6)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 Linked2-platform | Constellation-25",
+  "file_count": 212,
+  "gh_pages_url": "https://faceprintpay.github.io/linked2-platform/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform_salvage_1779151043/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform_salvage_1779151043/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/linked2-platform-salvage-1779151043/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/linked2-platform-salvage-1779151043/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/linked2-platform/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/linked2-platform/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/Linked2-platform/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/Linked2-platform/scripts/snapdragon/qdc/readme.md"
+  ],
+  "synced_at": "2026-12-21T21:24:13.845830"
+}
